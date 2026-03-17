@@ -1,0 +1,377 @@
+/* ===== Custom Typography ===== */
+.font-cursive {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+}
+
+.letter-spacing-wide {
+  letter-spacing: 0.2em;
+}
+
+/* ===== Layout Shapes ===== */
+.arched-top {
+  border-top-left-radius: 50% 20%;
+  border-top-right-radius: 50% 20%;
+}
+
+/* ===== Marble Background ===== */
+.marble-bg {
+  background-color: #fff;
+}
+
+/* ===== Gradient Overlay ===== */
+.gradient-overlay {
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.4) 100%);
+}
+
+/* ===== Texture Background ===== */
+.bg-texture {
+  background-image: url('Bg.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+  background-repeat: no-repeat;
+}
+
+body.bg-texture {
+  background-attachment: fixed;
+  background-color: #fff; /* Fallback */
+}
+
+/* Ensure the hero section doesn't have white gaps */
+#inicio {
+  background: transparent;
+}
+
+@media (max-width: 768px) {
+  body.bg-texture {
+    background-attachment: scroll; /* Back to scroll for mobile performance */
+  }
+}
+
+/* ===== Modal Overlay ===== */
+#gift-modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  animation: fadeBg 0.3s ease;
+}
+
+#gift-modal-overlay.active {
+  display: flex;
+}
+
+@keyframes fadeBg {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* ===== Modal Card ===== */
+#gift-modal-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 32px 24px 28px;
+  max-width: 420px;
+  width: 90%;
+  max-height: 88vh;
+  overflow-y: auto;
+  position: relative;
+  animation: slideUp 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Modal Close Button ===== */
+#modal-close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 32px; /* Increased from 22px */
+  font-weight: 300;
+  cursor: pointer;
+  color: #333;
+  line-height: 1;
+}
+
+#modal-close:hover {
+  color: #000;
+}
+
+/* ===== Gift Option Tabs ===== */
+.gift-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border: 1.5px solid #ccc;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  transition: border-color 0.2s;
+}
+
+.gift-option:hover {
+  border-color: #555;
+}
+
+.gift-option label {
+  font-size: 13px;
+  font-family: 'Montserrat', sans-serif;
+  color: #2d2d2d;
+  cursor: pointer;
+}
+
+.gift-option .price {
+  font-weight: 700;
+  font-size: 13px;
+  color: #2d2d2d;
+}
+
+/* ===== Bank Details Box ===== */
+.bank-details {
+  background: #ebebeb;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 18px 0 20px;
+  font-size: 13px;
+  line-height: 1.8;
+  font-family: 'Montserrat', sans-serif;
+  color: #0a0a0a;
+}
+
+.bank-details h4 {
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: 8px;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+/* ===== WhatsApp Button ===== */
+.whatsapp-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #25D366;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 24px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.2s;
+}
+
+.whatsapp-btn:hover {
+  background: #1ebe5b;
+}
+
+.whatsapp-btn svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+/* ===== RSVP Button (footer) ===== */
+.rsvp-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #0a0a0a;
+  color: #fff;
+  padding: 14px 40px;
+  border-radius: 50px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  transition: background 0.2s, transform 0.15s;
+}
+
+.rsvp-btn:hover {
+  background: #2d2d2d;
+  transform: translateY(-1px);
+}
+
+/* ===== Couple Photo Frame ===== */
+.couple-photo {
+  width: 220px;
+  height: 280px;
+  border-radius: 9999px;
+  overflow: hidden;
+  border: 4px solid #fff;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+  margin: 0 auto 32px;
+}
+
+.couple-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== Divider Photo Frame ===== */
+.divider-frame {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 16px;
+  background: #fff;
+  border-radius: 4px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  transform: rotate(-2deg);
+  transition: transform 0.3s ease;
+}
+
+.divider-frame:hover {
+  transform: rotate(0deg);
+}
+
+.divider-frame img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== Gallery Grid ===== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 12px;
+}
+
+.gallery-grid img {
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-placeholder {
+  aspect-ratio: 1 / 1;
+  background: #f0f0f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #a0a0a0;
+  font-size: 11px;
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 0.05em;
+}
+
+/* ===== RSVP Modal ===== */
+#rsvp-modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 1000;
+  justify-content: center;
+  align-items: center;
+  animation: fadeBg 0.3s ease;
+}
+
+#rsvp-modal-overlay.active {
+  display: flex;
+}
+
+#rsvp-modal-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 32px 24px 28px;
+  max-width: 420px;
+  width: 90%;
+  max-height: 88vh;
+  overflow-y: auto;
+  position: relative;
+  animation: slideUp 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+}
+
+#rsvp-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 18px;
+  background: none;
+  border: none;
+  font-size: 32px;
+  font-weight: 300;
+  cursor: pointer;
+  color: #333;
+  line-height: 1;
+}
+
+#rsvp-modal-close:hover {
+  color: #000;
+}
+
+.rsvp-action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #0a0a0a;
+  color: #fff;
+  border: none;
+  border-radius: 50px;
+  padding: 14px 24px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.rsvp-action-btn:hover:not(:disabled) {
+  background: #2d2d2d;
+}
+
+.rsvp-action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ===== Music Button Animations ===== */
+@keyframes music-pulse {
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(74, 74, 74, 0.4); }
+  70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(74, 74, 74, 0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(74, 74, 74, 0); }
+}
+
+#music-toggle.pulse {
+  animation: music-pulse 2s infinite;
+}
