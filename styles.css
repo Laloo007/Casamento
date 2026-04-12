@@ -33,6 +33,14 @@
   background-repeat: no-repeat;
 }
 
+.bg-texture-2 {
+  background-image: url('bg2.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+  background-repeat: no-repeat;
+}
+
 body.bg-texture {
   background-attachment: fixed;
   background-color: #fff; /* Fallback */

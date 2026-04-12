@@ -10,7 +10,7 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Montserrat:wght@300;400&amp;display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=1.2" />
   <script>
     tailwind.config = {
       theme: {
@@ -41,7 +41,9 @@
     Your browser does not support the audio element.
   </audio>
 
-  <button id="music-toggle" class="fixed top-6 left-6 z-[2000] w-10 h-10 bg-white/80 backdrop-blur-md border border-weddingAccent/30 rounded-full flex items-center justify-center shadow-md hover:bg-white transition-all duration-300" aria-label="Toggle Music">
+  <button id="music-toggle"
+    class="fixed top-6 left-6 z-[2000] w-10 h-10 bg-white/80 backdrop-blur-md border border-weddingAccent/30 rounded-full flex items-center justify-center shadow-md hover:bg-white transition-all duration-300"
+    aria-label="Toggle Music">
     <div id="music-icon-playing">
       <!-- Musical Note Icon (when not playing/paused) -->
       <svg class="w-5 h-5 text-weddingAccent" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
@@ -67,7 +69,8 @@
   <!-- ================================================ -->
   <section class="relative min-h-screen flex flex-col items-center text-center" id="inicio">
     <!-- Hero Image Container with Masking -->
-    <div class="w-full h-[85vh] overflow-hidden relative" style="mask-image: linear-gradient(to bottom, black 70%, transparent 100%); -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);">
+    <div class="w-full h-[85vh] overflow-hidden relative"
+      style="mask-image: linear-gradient(to bottom, black 70%, transparent 100%); -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);">
       <img alt="Hasnaá &amp; Cláudio" class="w-full h-full object-cover object-top" src="pic1.jpeg" />
       <!-- Texture Blend Overlay -->
       <div class="absolute inset-0 bg-texture mix-blend-overlay opacity-30"></div>
@@ -157,21 +160,24 @@
   <section class="bg-texture py-20 px-6 text-weddingDark text-center">
     <h2 class="font-serif text-3xl mb-6">Com a benção de Deus,</h2>
     <p class="text-sm leading-relaxed mb-12 px-4 opacity-80">
-      As famílias têm a honra de convidá-lo(a) para assistir à celebração
-      do enlace matrimonial dos seus filhos. Venha celebrar connosco este momento especial:
+      Têmos a honra de convidá-lo (a) ao enlance matrimonial dos nossos filhos, a qual se realiza Insha Allah de acordo
+      com a agenda abaixo:
     </p>
 
     <div class="max-w-sm mx-auto">
       <!-- Ceremony Card -->
       <div class="marble-bg text-weddingDark p-8 rounded-3xl shadow-2xl relative overflow-hidden">
-        <div class="mb-4 flex justify-center">
-          <span class="text-2xl"></span>
+        <div>
+          <div class="mb-4 flex justify-center">
+            <span class="text-2xl"></span>
+          </div>
+          <p class="font-semibold text-sm">Sábado</p>
+          <p class="text-lg font-bold">16 de Maio, 2026</p>
+          <h3 class="font-serif italic text-3xl mb-4">Cerimónia Civil</h3>
+          <div class="w-16 h-px bg-weddingDark mx-auto mb-4"></div>
+          <p class="text-lg font-bold">O Farol Eventos</p>
+          <p class="text-base">15H30</p>
         </div>
-        <h3 class="font-serif italic text-2xl mb-4">Cerimónia Civil <br> & <br> Copo de Água</h3>
-        <div class="w-16 h-px bg-weddingDark mx-auto mb-4"></div>
-        <p class="font-semibold text-sm">Sábado</p>
-        <p class="text-lg font-bold">16 de Maio, 2026</p>
-        <p class="text-sm">15H30</p>
         <div class="mt-6">
           <button id="ver-local-btn"
             class="w-full py-2 border border-weddingDark rounded-full flex items-center justify-center gap-2 hover:bg-weddingDark hover:text-white transition">
@@ -193,9 +199,11 @@
   <section class="bg-weddingGray py-20 px-8 text-center">
     <h2 class="font-serif text-3xl mb-6">Amigos e Família</h2>
     <p class="text-sm leading-relaxed opacity-80 mb-8">
-      Temos o prazer de anunciar o nosso casamento e queremos muito celebrar este momento convosco.<br /><br />
-      A celebração da nossa união só será completa com a sua companhia. Por favor, confirme a sua presença através do
-      botão abaixo.
+      É com imensa alegria que anunciamos o nosso casamento.
+      Este é um momento muito especial nas nossas vidas, e seria ainda mais significativo poder partilhá-lo consigo.
+
+      A celebração da nossa união só estará completa com a sua presença.
+      Por favor, confirme a sua participação através do botão abaixo.
     </p>
     <div class="flex flex-col items-center">
       <button id="rsvp-btn" class="rsvp-btn">
@@ -212,8 +220,8 @@
       class="border border-weddingDark/20 p-10 rounded-2xl text-center max-w-sm mx-auto bg-white/60 backdrop-blur-sm">
       <h2 class="font-serif text-3xl mb-6">Presente de Casamento</h2>
       <p class="text-sm leading-relaxed mb-8 opacity-80">
-        A sua presença é o nosso maior presente. No entanto, caso queira nos agraciar com um presente,
-        veja abaixo o resumo das nossas preferências.
+        A sua presença é o maior gesto de carinho que poderíamos receber.
+        Ainda assim, para aqueles que desejarem nos presentear, criámos uma seleção especial com as nossas preferências.
       </p>
       <button id="open-gift-modal"
         class="inline-flex items-center gap-2 bg-weddingAccent text-white px-8 py-3 rounded-md text-xs font-bold tracking-widest uppercase shadow-lg hover:bg-weddingDark transition">
@@ -230,7 +238,7 @@
       <button id="modal-close" aria-label="Fechar">&times;</button>
 
       <h2 style="font-family:'Cinzel',serif;font-size:20px;text-align:center;margin-bottom:6px;letter-spacing:0.08em;">
-        Lista de Presentes
+        Partilha de amor
       </h2>
       <p style="font-size:12px;text-align:center;color:#8a8a8a;margin-bottom:20px;font-family:'Montserrat',sans-serif;">
         Se desejar marcar este momento com um gesto especial, pode realizar o seu contributo através dos dados abaixo.
@@ -238,26 +246,19 @@
 
       <!-- Gift Options (display only) -->
       <div class="gift-option">
-        <label>🌙 Lua de Mel</label>
+        <label>🏠 Para o nosso lar</label>
         <span class="price"></span>
       </div>
 
       <div class="gift-option">
-        <label>🎂 Casamento</label>
+        <label> &#x1F49E; Inicio da vida a dois</label>
         <span class="price"></span>
       </div>
       <div class="gift-option">
-        <label>🏠 Artigos para o Lar</label>
+        <label>✨ Para os nossos sonhos</label>
         <span class="price"></span>
       </div>
-      <div class="gift-option">
-        <label>🎁 Surpresa</label>
-        <span class="price"></span>
-      </div>
-      <div class="gift-option">
-        <label>💛 Contribuição Simbólica</label>
-        <span class="price"></span>
-      </div>
+
 
       <!-- Bank Details -->
       <div class="bank-details">
@@ -284,7 +285,7 @@
   <!-- ================================================ -->
   <!-- DIVIDER PHOTO — pic2.jpeg                         -->
   <!-- ================================================ -->
-  <section class="py-24 px-6 overflow-hidden">
+  <section class="bg-texture-2 py-24 px-6 overflow-hidden">
     <div class="divider-frame">
       <img src="pic2.jpeg" alt="Hasnaa &amp; Cláudio — Momento especial" />
     </div>

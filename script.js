@@ -54,7 +54,7 @@ modalOverlay.addEventListener('click', (e) => {
 // WhatsApp Button Logic
 // ==============================
 document.getElementById('whatsapp-send').addEventListener('click', () => {
-  const phone   = '258840647071';
+  const phone   = '258845790450';
   const message = encodeURIComponent('Olá! Gostaria de enviar um presente para o casal Hasnaa & Cláudio. Segue em anexo o comprovativo de transferência. 💛');
   window.open(`https://wa.me/${phone}?text=${message}`, '_blank');
 });
